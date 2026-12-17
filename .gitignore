@@ -1,0 +1,7 @@
+*.yyz
+*.yymps
+*.exe
+*.zip
+build/
+.DS_Store
+Thumbs.db
